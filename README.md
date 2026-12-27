@@ -10,7 +10,9 @@ The [projects I share here](https://ash1sh95.github.io/projects.html) are indepe
 
 <p><a href="https://github.com/ash1sh95/evalmutant"><img src="images/mutant.jpg" width="32%" alt="EvalMutant"></a> <a href="https://ash1sh95.github.io/stagefit/#demo"><img src="images/stagefit.jpg" width="32%" alt="Stagefit guided demo"></a> <a href="https://github.com/ash1sh95/agent-control-plane"><img src="images/gate.jpg" width="32%" alt="Agent Control Plane"></a></p>
 
-### [EvalMutant](https://github.com/ash1sh95/evalmutant) · Testing the tests behind AI agents
+### [EvalMutant](https://github.com/ash1sh95/evalmutant) · Test your AI tests
+
+Would a scorer notice a refund that was off by one cent? Compare two checks against nine synthetic changes in the [interactive demo](https://ash1sh95.github.io/evalmutant/), or try the [offline skill and CLI](https://github.com/ash1sh95/evalmutant/releases/tag/v1.0.0).
 
 When an agent omits a tool argument, does the tool get the value Spark intended? I compared 110 defaults against Spark SQL and found one precision bug behind 27 mismatches in Unity Catalog's Python parser. A local patch brought all 110 into agreement. [Replay the experiment](https://github.com/ash1sh95/evalmutant/blob/main/docs/contracts.md).
 

@@ -1,10 +1,10 @@
 # Ashish Arun
 
-Technical Principal, Data & AI Enablement at **GM Financial** · Dallas, Texas
+Technical Principal, Data & AI Enablement · Dallas, Texas
 
 I work on **data and AI strategy, platform architecture and feature enablement**. I help product teams decide which Databricks capabilities to adopt, what belongs in the shared platform, and how to evaluate a feature before release.
 
-At GM Financial, I designed a [shared GenAI framework](https://ash1sh95.github.io/platform.html) that cut time to market by 40% across three product teams.
+The [projects I share here](https://ash1sh95.github.io/projects.html) are independent of my employer. All views are my own.
 
 [Portfolio](https://ash1sh95.github.io/) · [Interactive results](https://ash1sh95.github.io/evaluation.html) · [Résumé](https://ash1sh95.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ashish-a/)
 
@@ -24,10 +24,4 @@ I built a browser tool to replay Spark task timings across 12 worker counts and 
 
 A policy gate between a model and its tools. I separate permission, duplicate detection, rate limits and human approval from the model's own judgment. [Try the simulation](https://ash1sh95.github.io/lab.html) or [read the architecture](https://github.com/ash1sh95/agent-control-plane/blob/main/ARCHITECTURE.md).
 
-### [Unity Catalog](https://ash1sh95.github.io/open-source.html) · Five merged fixes
-
-A negative one-hour Python duration became **−47 hours** in SQL. [The fix](https://github.com/unitycatalog/unitycatalog/pull/2092) was one of five changes I contributed to preserve values across the Python and SQL boundary.
-
-### Databricks Center of Excellence
-
-As a founding member of our Databricks Center of Excellence, I helped train 500+ colleagues.
+**Open source:** Five merged Python fixes in Unity Catalog, including [negative interval conversion](https://github.com/unitycatalog/unitycatalog/pull/2092).

@@ -2,7 +2,9 @@
 
 Technical Principal, Data & AI Enablement at **GM Financial** · Dallas, Texas
 
-I build AI agents on Databricks. My work focuses on two questions: **Should the agent be allowed to act? Would our tests notice if it got the answer wrong?**
+I work on **data and AI strategy, platform architecture and feature enablement**. I help product teams decide which Databricks capabilities to adopt, what belongs in the shared platform, and how to evaluate a feature before release.
+
+At GM Financial, I designed a [shared GenAI framework](https://ash1sh95.github.io/platform.html) that cut time to market by 40% across three product teams.
 
 [Portfolio](https://ash1sh95.github.io/) · [Interactive results](https://ash1sh95.github.io/evaluation.html) · [Résumé](https://ash1sh95.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ashish-a/)
 
@@ -26,6 +28,6 @@ A policy gate between a model and its tools. I separate permission, duplicate de
 
 A negative one-hour Python duration became **−47 hours** in SQL. [The fix](https://github.com/unitycatalog/unitycatalog/pull/2092) was one of five changes I contributed to preserve values across the Python and SQL boundary.
 
-### Platform leadership
+### Databricks Center of Excellence
 
-At GM Financial, I designed a [shared GenAI framework](https://ash1sh95.github.io/platform.html) that cut time to market for AI features by 40% across three product teams. As a founding member of our Databricks Center of Excellence, I helped train 500+ colleagues.
+As a founding member of our Databricks Center of Excellence, I helped train 500+ colleagues.

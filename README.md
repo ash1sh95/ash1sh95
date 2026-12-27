@@ -14,7 +14,7 @@ Two SQL queries agree on revenue until an order has a second payment. My CLI fin
 
 ### [Stagefit](https://ash1sh95.github.io/stagefit/) · Size a Spark experiment
 
-Replay a local Spark event log across 13 worker counts. Compare modeled task time and worker cost before running a cluster trial. [Chrome extension and source](https://github.com/ash1sh95/databricks-insight-agent/tree/main/stagefit).
+Replay a local Spark event log across 12 worker counts. Compare modeled task time and worker cost before running a cluster trial. [Chrome extension and source](https://github.com/ash1sh95/databricks-insight-agent/tree/main/stagefit).
 
 ### [Agent Control Plane](https://github.com/ash1sh95/agent-control-plane) · Decide before execution
 

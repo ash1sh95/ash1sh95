@@ -8,9 +8,13 @@ I build AI agents on Databricks. My work focuses on two questions: **Should the 
 
 <p><a href="https://github.com/ash1sh95/evalmutant"><img src="images/mutant.jpg" width="32%" alt="EvalMutant"></a> <a href="https://github.com/ash1sh95/agent-control-plane"><img src="images/gate.jpg" width="32%" alt="Agent Control Plane"></a> <a href="https://ash1sh95.github.io/open-source.html"><img src="images/unity.jpg" width="32%" alt="Unity Catalog contributions"></a></p>
 
-### [EvalMutant](https://github.com/ash1sh95/evalmutant) · Test the test
+### [EvalMutant](https://github.com/ash1sh95/evalmutant) · Catch AI answers that are right by accident
 
-A billing answer was off by a dollar and still passed. I built a Python tool that changes one output at a time and runs the scorer again. Then I fixed the [Agent Kit](https://github.com/ash1sh95/databricks-agent-kit) to check tool sequences and invoice amounts. On eight synthetic cases, detection rose from **9 to 32 of 47 edits**. [Inspect the 15 survivors](https://ash1sh95.github.io/evaluation.html#study) or [reproduce the study](https://github.com/ash1sh95/evalmutant/blob/main/docs/study.md).
+Two SQL queries agree on revenue until an order has a second payment. My CLI finds the disagreement and shrinks it to three rows. [Reproduce the SQL study](https://github.com/ash1sh95/evalmutant/blob/main/docs/sql.md) or [inspect the agent scoring experiment](https://ash1sh95.github.io/evaluation.html#study).
+
+### [Stagefit](https://ash1sh95.github.io/stagefit/) · Size a Spark experiment
+
+Replay a local Spark event log across 13 worker counts. Compare modeled task time and worker cost before running a cluster trial. [Chrome extension and source](https://github.com/ash1sh95/databricks-insight-agent/tree/main/stagefit).
 
 ### [Agent Control Plane](https://github.com/ash1sh95/agent-control-plane) · Decide before execution
 

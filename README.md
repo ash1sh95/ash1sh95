@@ -10,7 +10,7 @@ I build AI agents on Databricks. My work focuses on two questions: **Should the 
 
 ### [EvalMutant](https://github.com/ash1sh95/evalmutant) · Test the test
 
-A billing answer was off by a dollar and still passed. I built a Python tool that changes one output at a time and runs the scorer again. On eight synthetic [Agent Kit](https://github.com/ash1sh95/databricks-agent-kit) examples, exact tool checks caught **15 additional changes** but still missed incorrect amounts. [Reproduce the study](https://github.com/ash1sh95/evalmutant/blob/main/docs/study.md).
+A billing answer was off by a dollar and still passed. I built a Python tool that changes one output at a time and runs the scorer again. Then I fixed the [Agent Kit](https://github.com/ash1sh95/databricks-agent-kit) to check tool sequences and invoice amounts. On eight synthetic cases, detection rose from **9 to 32 of 47 edits**. [Inspect the 15 survivors](https://ash1sh95.github.io/evaluation.html#study) or [reproduce the study](https://github.com/ash1sh95/evalmutant/blob/main/docs/study.md).
 
 ### [Agent Control Plane](https://github.com/ash1sh95/agent-control-plane) · Decide before execution
 

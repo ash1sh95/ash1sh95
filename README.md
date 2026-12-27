@@ -6,15 +6,15 @@ I build AI agents on Databricks. My work focuses on two questions: **Should the 
 
 [Portfolio](https://ash1sh95.github.io/) · [Interactive results](https://ash1sh95.github.io/evaluation.html) · [Résumé](https://ash1sh95.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ashish-a/)
 
-<p><a href="https://github.com/ash1sh95/evalmutant"><img src="images/mutant.jpg" width="32%" alt="EvalMutant"></a> <a href="https://github.com/ash1sh95/agent-control-plane"><img src="images/gate.jpg" width="32%" alt="Agent Control Plane"></a> <a href="https://ash1sh95.github.io/open-source.html"><img src="images/unity.jpg" width="32%" alt="Unity Catalog contributions"></a></p>
+<p><a href="https://ash1sh95.github.io/stagefit/#demo"><img src="images/stagefit.jpg" width="32%" alt="Stagefit guided demo"></a> <a href="https://github.com/ash1sh95/evalmutant"><img src="images/mutant.jpg" width="32%" alt="EvalMutant"></a> <a href="https://github.com/ash1sh95/agent-control-plane"><img src="images/gate.jpg" width="32%" alt="Agent Control Plane"></a></p>
+
+### [Stagefit](https://ash1sh95.github.io/stagefit/#demo) · Pick the next Spark cluster to test
+
+I built a local browser tool and Chrome extension to replay Spark task timings across 12 worker counts. Then I measured where the estimates broke down on real Spark runs. [Watch the walkthrough](https://ash1sh95.github.io/stagefit-story.html) · [Reproduce the benchmark](https://github.com/ash1sh95/databricks-insight-agent/tree/main/benchmarks/stagefit).
 
 ### [EvalMutant](https://github.com/ash1sh95/evalmutant) · Catch AI answers that are right by accident
 
 Two SQL queries agree on revenue until an order has a second payment. My CLI finds the disagreement and shrinks it to three rows. [Reproduce the SQL study](https://github.com/ash1sh95/evalmutant/blob/main/docs/sql.md) or [inspect the agent scoring experiment](https://ash1sh95.github.io/evaluation.html#study).
-
-### [Stagefit](https://ash1sh95.github.io/stagefit/) · Size a Spark experiment
-
-Replay a local Spark event log across 12 worker counts. Compare modeled task time and worker cost before running a cluster trial. [Chrome extension and source](https://github.com/ash1sh95/databricks-insight-agent/tree/main/stagefit).
 
 ### [Agent Control Plane](https://github.com/ash1sh95/agent-control-plane) · Decide before execution
 

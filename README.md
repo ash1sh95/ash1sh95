@@ -12,7 +12,7 @@ The [projects I share here](https://ash1sh95.github.io/projects.html) are indepe
 
 ### [EvalMutant](https://github.com/ash1sh95/evalmutant) · Test your AI tests
 
-When I changed a large ticket ID by one, Python rejected it and Promptfoo object equality accepted it. Both rejected the change when the IDs were strings. [Inspect all 74 synthetic checks](https://ash1sh95.github.io/evalmutant/parity/), [test a one-cent refund error](https://ash1sh95.github.io/evalmutant/), or [run the offline skill and CLI](https://github.com/ash1sh95/evalmutant/releases/tag/v1.1.0).
+When I changed a large ticket ID by one, Python rejected it and Promptfoo object equality accepted it. Both rejected the change when the IDs were strings. [Inspect all 74 synthetic checks](https://ash1sh95.github.io/evalmutant/parity/), [test a one-cent refund error](https://ash1sh95.github.io/evalmutant/), or [run the offline skill and CLI](https://github.com/ash1sh95/evalmutant/releases/latest).
 
 When an agent omits a tool argument, does the tool get the value Spark intended? I compared 110 defaults against Spark SQL and found one precision bug behind 27 mismatches in Unity Catalog's Python parser. A local patch brought all 110 into agreement. [Replay the experiment](https://github.com/ash1sh95/evalmutant/blob/main/docs/contracts.md).
 
